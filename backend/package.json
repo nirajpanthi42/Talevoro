@@ -12,8 +12,10 @@
   "author": "niraj panthi",
   "license": "ISC",
   "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
     "@types/node": "^26.6.12",
     "@types/pg": "^8.23.1",
     "nodemon": "^3.1.14",
@@ -25,15 +27,20 @@
   "dependencies": {
     "@apollo/server": "^5.5.4",
     "@as-integrations/express5": "^1.1.2",
+    "@google/genai": "^3.12.0",
     "@prisma/adapter-pg": "^7.10.1",
     "@prisma/client": "^7.10.1",
     "@types/axios": "^0.9.36",
     "axios": "^1.22.0",
+    "bcrypt": "^6.0.0",
     "body-parser": "^2.4.0",
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
     "graphql": "^16.15.0",
-    "pg": "^8.23.1"
+    "jsonwebtoken": "^9.0.3",
+    "openai": "^7.82.1",
+    "pg": "^8.23.1",
+    "redis": "^6.4.0"
   }
 }

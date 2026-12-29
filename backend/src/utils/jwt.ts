@@ -1,7 +1,7 @@
 import "dotenv/config";
 import jwt from "jsonwebtoken";
 
-const secret = "da859e453adafd7adb4bae18dcb9704b5afbb8f320ea585e06a1dc32a804227d";
+const secret = "JWT_SECRET"
 
 if (!secret) {
   throw new Error("JWT_SECRET is required");

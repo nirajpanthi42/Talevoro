@@ -9,11 +9,9 @@ if (!apiKey) {
 }
 
 const gemini = new GoogleGenAI({ apiKey });
-
 const model = (
   process.env.GEMINI_MODEL || "gemini-3.5-flash-lite"
 ).trim();
-
 console.log("Gemini model:", model);
 
 async function generateWithRetry(prompt: string) {

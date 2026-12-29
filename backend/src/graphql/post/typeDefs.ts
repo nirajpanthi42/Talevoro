@@ -4,6 +4,7 @@ export const postTypeDefs = `#graphql
     title: String!
     content: String!
     author: String!
+    authorId: Int
     createdAt: String!
     updatedAt: String!
   }
@@ -14,17 +15,12 @@ export const postTypeDefs = `#graphql
   }
 
   type Mutation {
-    createPost(
-      title: String!
-      content: String!
-      author: String!
-    ): Post!
+    createPost(title: String!, content: String!): Post!
 
     updatePost(
       id: Int!
-      title: String!
-      content: String!
-      author: String!
+      title: String
+      content: String
     ): Post!
 
     deletePost(id: Int!): Boolean!
